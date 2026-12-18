@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+client/dist/
+server/dist/
+*.tsbuildinfo
+
+# Local configuration and secrets
+.env
+.env.local
+.env.*.local
+
+# Local database (never commit runtime data)
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+
+# Logs and test evidence
+logs/
+*.log
+coverage/
+tests/evidence/*.log
+tests/evidence/*.json
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+tmp/
+temp/
+*.tmp
